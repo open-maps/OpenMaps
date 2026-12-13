@@ -27,7 +27,7 @@ androidxCore = "1.18.0"
 maplibreNavigation = "5.0.1"
 spatialk = "0.8.0"
 coil = "3.6.3"
-ktlint = "14.2.0"
+ktlint = "15.0.1"
 
 # Android SDK
 compileSdk = "37"
